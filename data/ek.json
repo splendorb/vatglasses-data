@@ -999,7 +999,7 @@
     {
       "id": "EKRK-WEST",
       "group": "EKRK",
-      "owner": ["RA", "R", "K", "W", "O"],
+      "owner": ["RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 35,
