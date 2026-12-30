@@ -3,7 +3,7 @@
     {
       "id": "EKCHAREA30 TEMP2",
       "group": "EKCH",
-      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -27,7 +27,7 @@
     {
       "id": "EKCHAREA30 TEMP1",
       "group": "EKCH",
-      "owner": ["P", "O", "W", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["P", "O", "W", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -57,7 +57,7 @@
     {
       "id": "EKCH-AREA22",
       "group": "EKCH",
-      "owner": ["P", "W", "O", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["P", "W", "O", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -81,7 +81,7 @@
     {
       "id": "EKCH AREA30 TEMPAPP",
       "group": "EKCH",
-      "owner": ["P", "W", "O", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["P", "W", "O", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -111,7 +111,7 @@
     {
       "id": "EKCH AREA22 TEMPAPP",
       "group": "EKCH",
-      "owner": ["P", "W", "O", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["P", "W", "O", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -135,7 +135,7 @@
     {
       "id": "EKYTTWR",
       "group": "EKYT",
-      "owner": ["YTT", "YT", "L", "V", "N", "UV", "UN"],
+      "owner": ["YTT", "YT", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -161,7 +161,7 @@
     {
       "id": "EKVJTIZ",
       "group": "TIZ",
-      "owner": ["VJ", "BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["VJ"],
       "sectors": [
         {
           "min": 0,
@@ -199,7 +199,7 @@
     {
       "id": "EKSPTWR",
       "group": "EKSP",
-      "owner": ["ST", "SP", "N", "V", "UV", "UN"],
+      "owner": ["SPT", "SP", "N", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -281,7 +281,7 @@
     {
       "id": "EKRKTWR",
       "group": "EKRK",
-      "owner": ["RT", "RD", "R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["RT", "RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -306,7 +306,7 @@
     {
       "id": "EKKATWR",
       "group": "EKKA",
-      "owner": ["KT", "KA", "L", "V", "N", "UV", "UN"],
+      "owner": ["KAT", "KA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -333,7 +333,7 @@
     {
       "id": "EKEBTIZ",
       "group": "TIZ",
-      "owner": ["ET", "BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["EB", "F", "BA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -382,7 +382,7 @@
     {
       "id": "EKCHCTWR",
       "group": "EKCH",
-      "owner": ["GW"],
+      "owner": ["GW", "GE"],
       "sectors": [
         {
           "min": 0,
@@ -405,7 +405,7 @@
     {
       "id": "EKCHATWR",
       "group": "EKCH",
-      "owner": ["ARR", "DEP", "GW", "W", "O", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["ARR", "DEP", "GW", "W", "O", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -428,7 +428,7 @@
     {
       "id": "EKBITWR",
       "group": "EKBI",
-      "owner": ["BT", "BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["BT", "BA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -446,7 +446,7 @@
     {
       "id": "EKAHTWR",
       "group": "EKAH",
-      "owner": ["AT", "AH", "L", "V", "N", "UV", "UN"],
+      "owner": ["AHT", "AH", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -472,7 +472,7 @@
     {
       "id": "EKYTLTA",
       "group": "EKYT",
-      "owner": ["YT", "L", "V", "N", "UV", "UN"],
+      "owner": ["YT", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -496,7 +496,7 @@
     {
       "id": "EKYTAPP",
       "group": "EKYT",
-      "owner": ["YT", "L", "V", "N", "UV", "UN"],
+      "owner": ["YT", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 15,
@@ -522,7 +522,7 @@
     {
       "id": "EKSPLTA",
       "group": "EKSP",
-      "owner": ["SP", "N", "V", "UV", "UN"],
+      "owner": ["SP", "N", "UV", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -550,7 +550,7 @@
     {
       "id": "EKSPAPP",
       "group": "EKSP",
-      "owner": ["SP", "N", "V", "UV", "UN"],
+      "owner": ["SP", "N", "UV", "UN"],
       "sectors": [
         {
           "min": 15,
@@ -570,17 +570,17 @@
     {
       "id": "EKSBTIA",
       "group": "TIA",
-      "owner": ["SB", "SP", "N", "V", "UV", "UN"],
+      "owner": ["SB", "SP", "N", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
           "max": 34,
           "points": [
-            ["545130", "0095230"],
-            ["545530", "0100060"],
-            ["550380", "0094810"],
-            ["550150", "0093710"],
-            ["545130", "0095230"]
+            ["545121", "0095218"],
+            ["550129", "0093707"],
+            ["550346", "0094802"],
+            ["545522", "0100026"],
+            ["545121", "0095218"]
           ]
         }
       ]
@@ -876,7 +876,7 @@
     {
       "id": "EKRKAPP",
       "group": "EKRK",
-      "owner": ["RD", "R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 25,
@@ -896,7 +896,7 @@
     {
       "id": "EKRKAPP",
       "group": "EKRK",
-      "owner": ["RD", "R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 25,
@@ -915,7 +915,7 @@
     {
       "id": "EKRKAPP",
       "group": "EKRK",
-      "owner": ["RD", "R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 25,
@@ -933,7 +933,7 @@
     {
       "id": "EKRKAPP",
       "group": "EKRK",
-      "owner": ["RD", "R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 15,
@@ -954,7 +954,7 @@
     {
       "id": "EKRKAPP",
       "group": "EKRK",
-      "owner": ["RD", "R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "min": 15,
@@ -972,7 +972,7 @@
     {
       "id": "EKODTIA",
       "group": "TIA",
-      "owner": ["OD", "D", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["OD", "F", "D", "I", "E", "B", "C", "UC", "A", "UA", "UV", "UN"],
       "sectors": [
         {
           "min": 0,
@@ -990,7 +990,7 @@
     {
       "id": "EKKALTA",
       "group": "EKKA",
-      "owner": ["KA", "L", "V", "N", "UV", "UN"],
+      "owner": ["KA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -1011,7 +1011,7 @@
     {
       "id": "EKKAAPP",
       "group": "EKKA",
-      "owner": ["KA", "L", "V", "N", "UV", "UN"],
+      "owner": ["KA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 15,
@@ -1092,7 +1092,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1135,7 +1135,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1178,7 +1178,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1221,7 +1221,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1258,7 +1258,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1294,7 +1294,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1326,7 +1326,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "I", "R", "K", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "I", "R", "K", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1358,7 +1358,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1401,7 +1401,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1444,7 +1444,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1485,7 +1485,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1521,7 +1521,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1556,7 +1556,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1589,7 +1589,7 @@
     {
       "id": "EKCHAPPW",
       "group": "EKCH",
-      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1622,7 +1622,7 @@
     {
       "id": "EKCHAPPS",
       "group": "EKCH",
-      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1660,7 +1660,7 @@
     {
       "id": "EKCHAPPS",
       "group": "EKCH",
-      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1697,7 +1697,7 @@
     {
       "id": "EKCHAPPS",
       "group": "EKCH",
-      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1735,7 +1735,7 @@
     {
       "id": "EKCHAPPS",
       "group": "EKCH",
-      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1773,7 +1773,7 @@
     {
       "id": "EKCHAPPN",
       "group": "EKCH",
-      "owner": ["W", "O", "I", "K", "R", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "I", "K", "R", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1816,7 +1816,7 @@
     {
       "id": "EKCHAPPN",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1857,7 +1857,7 @@
     {
       "id": "EKCHAPPN",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1897,7 +1897,7 @@
     {
       "id": "EKCHAPPN",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1934,7 +1934,7 @@
     {
       "id": "EKCHAPPN",
       "group": "EKCH",
-      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["W", "O", "R", "K", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -1972,7 +1972,7 @@
     {
       "id": "EKCHAPPE",
       "group": "EKCH",
-      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["O", "W", "K", "R", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -2014,7 +2014,7 @@
     {
       "id": "EKCHAPPE",
       "group": "EKCH",
-      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -2056,7 +2056,7 @@
     {
       "id": "EKCHAPPE",
       "group": "EKCH",
-      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -2094,7 +2094,7 @@
     {
       "id": "EKCHAPPE",
       "group": "EKCH",
-      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -2136,7 +2136,7 @@
     {
       "id": "EKCHAPPE",
       "group": "EKCH",
-      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -2178,7 +2178,7 @@
     {
       "id": "EKCHAPPE",
       "group": "EKCH",
-      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "UC", "UN"],
+      "owner": ["K", "R", "O", "W", "I", "B", "D", "E", "A", "C", "UC", "UN"],
       "sectors": [
         {
           "runways": [
@@ -2212,7 +2212,7 @@
     {
       "id": "EKBILTA",
       "group": "EKBI",
-      "owner": ["BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["BA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 105,
@@ -2239,7 +2239,7 @@
     {
       "id": "EKBIAPP",
       "group": "EKBI",
-      "owner": ["BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["BA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 75,
@@ -2266,7 +2266,7 @@
     {
       "id": "EKBIAPP",
       "group": "EKBI",
-      "owner": ["BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["BA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 45,
@@ -2289,7 +2289,7 @@
     {
       "id": "EKBIAPP",
       "group": "EKBI",
-      "owner": ["BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["BA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 25,
@@ -2312,7 +2312,7 @@
     {
       "id": "EKBIAPP",
       "group": "EKBI",
-      "owner": ["BA", "L", "V", "N", "UV", "UN"],
+      "owner": ["BA", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 15,
@@ -2330,7 +2330,7 @@
     {
       "id": "EKAHLTA",
       "group": "EKAH",
-      "owner": ["AH", "L", "V", "N", "UV", "UN"],
+      "owner": ["AH", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -2352,7 +2352,7 @@
     {
       "id": "EKAHAPP",
       "group": "EKAH",
-      "owner": ["AH", "L", "V", "N", "UV", "UN"],
+      "owner": ["AH", "L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 15,
@@ -2378,7 +2378,7 @@
     {
       "id": "EKDK_V",
       "group": "EKDK",
-      "owner": ["V", "N", "UV", "UN"],
+      "owner": ["V", "UV", "UN"],
       "sectors": [
         {
           "min": 285,
@@ -2406,7 +2406,7 @@
     {
       "id": "EKDK_UV",
       "group": "EKDK",
-      "owner": ["UV", "V", "N", "UN"],
+      "owner": ["UV", "V", "UN"],
       "sectors": [
         {
           "min": 365,
@@ -2434,7 +2434,7 @@
     {
       "id": "EKDK_UN",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 365,
@@ -2461,7 +2461,7 @@
     {
       "id": "EKDK_UN",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 365,
@@ -2492,9 +2492,74 @@
       ]
     },
     {
+      "id": "EKDK_COIF-E",
+      "group": "EKDK",
+      "owner": ["Y", "F"],
+      "sectors": [
+        {
+          "min": 000,
+          "max": 085,
+          "points": [
+            ["550000", "0063000"],
+            ["550000", "0060000"],
+            ["560000", "0060000"],
+            ["570000", "0060000"],
+            ["570000", "0063250"],
+            ["570000", "0073000"],
+            ["560518", "0080440"],
+            ["553658", "0080855"],
+            ["552420", "0080007"],
+            ["550000", "0074257"],
+            ["550000", "0063000"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EKDK_COIF-N",
+      "group": "EKDK",
+      "owner": ["Y", "F"],
+      "sectors": [
+        {
+          "min": 000,
+          "max": 085,
+          "points": [
+            ["560000", "0060000"],
+            ["555458", "0032055"],
+            ["560510", "0031455"],
+            ["563500", "0050000"],
+            ["570000", "0050000"],
+            ["570000", "0060000"],
+            ["560000", "0060000"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EKDK_COIF-S",
+      "group": "EKDK",
+      "owner": ["Y", "F"],
+      "sectors": [
+        {
+          "min": 000,
+          "max": 085,
+          "points": [
+            ["550000", "0060000"],
+            ["550000", "0050000"],
+            ["551958", "0041955"],
+            ["554552", "0032208"],
+            ["555004", "0032355"],
+            ["555458", "0032055"],
+            ["560000", "0060000"],
+            ["550000", "0060000"]
+          ]
+        }
+      ]
+    },
+    {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 75,
@@ -2522,7 +2587,7 @@
     {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 65,
@@ -2554,7 +2619,7 @@
     {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 45,
@@ -2583,7 +2648,7 @@
     {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 35,
@@ -2621,7 +2686,7 @@
     {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 35,
@@ -2647,7 +2712,7 @@
     {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 195,
@@ -2674,7 +2739,7 @@
     {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 125,
@@ -2707,7 +2772,7 @@
     {
       "id": "EKDK_N",
       "group": "EKDK",
-      "owner": ["N", "V", "UV", "UN"],
+      "owner": ["N", "UN", "UV"],
       "sectors": [
         {
           "min": 85,
@@ -2746,7 +2811,7 @@
     {
       "id": "EKDK_L",
       "group": "EKDK",
-      "owner": ["L", "V", "N", "UV", "UN"],
+      "owner": ["L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 125,
@@ -2774,7 +2839,7 @@
     {
       "id": "EKDK_L",
       "group": "EKDK",
-      "owner": ["L", "V", "N", "UV", "UN"],
+      "owner": ["L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 75,
@@ -2812,7 +2877,7 @@
     {
       "id": "EKDK_L",
       "group": "EKDK",
-      "owner": ["L", "V", "N", "UV", "UN"],
+      "owner": ["L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 65,
@@ -2852,7 +2917,7 @@
     {
       "id": "EKDK_L",
       "group": "EKDK",
-      "owner": ["L", "V", "N", "UV", "UN"],
+      "owner": ["L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 45,
@@ -2890,7 +2955,7 @@
     {
       "id": "EKDK_L",
       "group": "EKDK",
-      "owner": ["L", "V", "N", "UV", "UN"],
+      "owner": ["L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -2931,7 +2996,7 @@
     {
       "id": "EKDK_L",
       "group": "EKDK",
-      "owner": ["L", "V", "N", "UV", "UN"],
+      "owner": ["L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -2949,7 +3014,7 @@
     {
       "id": "EKDK_L",
       "group": "EKDK",
-      "owner": ["L", "V", "N", "UV", "UN"],
+      "owner": ["L", "V", "UV", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -2975,7 +3040,7 @@
     {
       "id": "EKDK_I",
       "group": "EKDK",
-      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 195,
@@ -3000,7 +3065,7 @@
     {
       "id": "EKDK_I",
       "group": "EKDK",
-      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -3032,7 +3097,7 @@
     {
       "id": "EKDK_I",
       "group": "EKDK",
-      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -3057,7 +3122,7 @@
     {
       "id": "EKDK_I",
       "group": "EKDK",
-      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -3089,7 +3154,7 @@
     {
       "id": "EKDK_I",
       "group": "EKDK",
-      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["I", "A", "D", "B", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -3112,7 +3177,7 @@
     {
       "id": "EKDK_E",
       "group": "EKDK",
-      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 195,
@@ -3135,7 +3200,7 @@
     {
       "id": "EKDK_E",
       "group": "EKDK",
-      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 75,
@@ -3166,7 +3231,7 @@
     {
       "id": "EKDK_E",
       "group": "EKDK",
-      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 65,
@@ -3199,7 +3264,7 @@
     {
       "id": "EKDK_E",
       "group": "EKDK",
-      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 45,
@@ -3234,7 +3299,7 @@
     {
       "id": "EKDK_E",
       "group": "EKDK",
-      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -3270,7 +3335,7 @@
     {
       "id": "EKDK_E",
       "group": "EKDK",
-      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 125,
@@ -3298,7 +3363,7 @@
     {
       "id": "EKDK_E",
       "group": "EKDK",
-      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["E", "C", "D", "I", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -3320,7 +3385,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 195,
@@ -3341,7 +3406,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 125,
@@ -3376,7 +3441,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 65,
@@ -3413,7 +3478,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 45,
@@ -3447,7 +3512,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -3486,7 +3551,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -3507,7 +3572,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -3543,7 +3608,7 @@
     {
       "id": "EKDK_D",
       "group": "EKDK",
-      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "UV", "UN"],
+      "owner": ["D", "C", "I", "E", "B", "UC", "UA", "A", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -3577,7 +3642,7 @@
     {
       "id": "EKDK_C",
       "group": "EKDK",
-      "owner": ["C", "A", "UC", "UA", "UV", "UN"],
+      "owner": ["C", "A", "UC", "UA", "UN"],
       "sectors": [
         {
           "min": 285,
@@ -3608,7 +3673,7 @@
     {
       "id": "EKDK_UC",
       "group": "EKDK",
-      "owner": ["UC", "C", "A", "UA", "UN", "UV", "UN"],
+      "owner": ["UC", "C", "A", "UA", "UN", "UN"],
       "sectors": [
         {
           "min": 365,
@@ -3639,7 +3704,7 @@
     {
       "id": "EKDK_B",
       "group": "EKDK",
-      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -3661,7 +3726,7 @@
     {
       "id": "EKDK_B",
       "group": "EKDK",
-      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 195,
@@ -3685,7 +3750,7 @@
     {
       "id": "EKDK_B",
       "group": "EKDK",
-      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 35,
@@ -3717,7 +3782,7 @@
     {
       "id": "EKDK_B",
       "group": "EKDK",
-      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -3749,7 +3814,7 @@
     {
       "id": "EKDK_B",
       "group": "EKDK",
-      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 245,
@@ -3773,7 +3838,7 @@
     {
       "id": "EKDK_B",
       "group": "EKDK",
-      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "UV", "UN"],
+      "owner": ["B", "A", "I", "D", "E", "UA", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 105,
@@ -3796,7 +3861,7 @@
     {
       "id": "EKDK_A",
       "group": "EKDK",
-      "owner": ["A", "C", "UA", "UC", "UV", "UN"],
+      "owner": ["A", "C", "UA", "UC", "UN"],
       "sectors": [
         {
           "min": 285,
@@ -3833,7 +3898,7 @@
     {
       "id": "EKDK_UA",
       "group": "EKDK",
-      "owner": ["UA", "A", "C", "UC", "UV", "UN"],
+      "owner": ["UA", "A", "UC", "C", "UN"],
       "sectors": [
         {
           "min": 365,
@@ -3918,7 +3983,7 @@
       "pre": ["EKAH"],
       "colours": [{ "hex": "#0000a4" }]
     },
-    "AT": {
+    "AHT": {
       "callsign": "Aarhus Tower",
       "frequency": "118.530",
       "type": "TWR",
@@ -3937,7 +4002,7 @@
       "frequency": "119.250",
       "type": "APP",
       "pre": ["EKBI"],
-      "colours": [{ "hex": "#000007" }]
+      "colours": [{ "hex": "#87cefa" }]
     },
     "BT": {
       "callsign": "Billund Tower",
@@ -3959,6 +4024,13 @@
       "type": "TWR",
       "pre": ["EKCH"],
       "colours": [{ "hex": "#005b00" }]
+    },
+    "GE": {
+      "callsign": "Kastrup Tower",
+      "frequency": "121.830",
+      "type": "TWR",
+      "pre": ["EKCH"],
+      "colours": [{ "hex": "#005c00" }]
     },
     "DEP": {
       "callsign": "Kastrup Tower",
@@ -4037,6 +4109,13 @@
       "pre": ["EKDK"],
       "colours": [{ "hex": "#800000" }]
     },
+    "F": {
+      "callsign": "Copenhagen Information",
+      "frequency": "129.475",
+      "type": "CTR",
+      "pre": ["EKDK"],
+      "colours": [{ "hex": "#14c48c" }]
+    },
     "I": {
       "callsign": "Copenhagen Control",
       "frequency": "121.380",
@@ -4093,7 +4172,14 @@
       "pre": ["EKDK"],
       "colours": [{ "hex": "#120a8f" }]
     },
-    "ET": {
+    "Y": {
+      "callsign": "Copenhagen Information",
+      "frequency": "124.000",
+      "type": "CTR",
+      "pre": ["EKDK"],
+      "colours": [{ "hex": "#178ea6" }]
+    },
+    "EB": {
       "callsign": "Esbjerg Information",
       "frequency": "120.155",
       "type": "TWR",
@@ -4105,9 +4191,9 @@
       "frequency": "120.430",
       "type": "APP",
       "pre": ["EKKA"],
-      "colours": [{ "hex": "#00004a" }]
+      "colours": [{ "hex": "#ffff00" }]
     },
-    "KT": {
+    "KAT": {
       "callsign": "Karup Tower",
       "frequency": "119.580",
       "type": "TWR",
@@ -4121,7 +4207,7 @@
       "pre": ["EKOD"],
       "colours": [{ "hex": "#008c00" }]
     },
-    "RD": {
+    "RA": {
       "callsign": "Roskilde Approach",
       "frequency": "125.530",
       "type": "APP",
@@ -4156,12 +4242,19 @@
       "pre": ["EKSP"],
       "colours": [{ "hex": "#000092" }]
     },
-    "ST": {
+    "SPT": {
       "callsign": "Skrydstrup Tower",
       "frequency": "118.280",
       "type": "TWR",
       "pre": ["EKSP"],
       "colours": [{ "hex": "#004200" }]
+    },
+    "VD": {
+      "callsign": "Vamdrup Information",
+      "frequency": "118.655",
+      "type": "TWR",
+      "pre": ["EKVD"],
+      "colours": [{ "hex": "#00e900" }]
     },
     "VJ": {
       "callsign": "Stauning Information",
@@ -4175,14 +4268,14 @@
       "frequency": "123.980",
       "type": "APP",
       "pre": ["EKYT"],
-      "colours": [{ "hex": "#330a00" }]
+      "colours": [{ "hex": "#1d8ff" }]
     },
     "YF": {
       "callsign": "Aalborg Arrival",
       "frequency": "120.700",
       "type": "APP",
       "pre": ["EKYT"],
-      "colours": [{ "hex": "#000033" }]
+      "colours": [{ "hex": "#87cefa" }]
     },
     "YTT": {
       "callsign": "Aalborg Tower",
@@ -4196,10 +4289,14 @@
   "callsigns": {
     "DEL": {
       "": "Delivery",
-      "C": "Coordinator"
     },
     "GND": {
-      "": "Ground"
+      "": "Apron"
+    },
+    "RMP": {
+      "": "Handling",
+      "D": "De-Icing",
+      "I": "De-Icing"
     },
     "TWR": {
       "": "Tower",
@@ -4207,11 +4304,22 @@
     },
     "APP": {
       "": "Approach",
-      "F": "Final",
-      "U": "Control"
+      "P": "Final",
+      "A": "Arrival",
+      "I": "Information"
+    },
+    "CTR": {
+      "": "Control",
+      "F": "Information",
+      "Y": "Information",
+      "MIL": "DENMIL Information"
     },
     "DEP": {
       "": "Departure"
+    },
+    "FMP": {
+      "": "Flow Management",
+      "C": "Airport Operations"
     }
   },
 
@@ -4245,7 +4353,7 @@
       "callsign": "Kastrup",
       "coord": [55.617917, 12.655972],
       "runways": ["22", "04", "30", "12"],
-      "topdown": ["W", "O", "R", "K", "P", "I", "B", "D", "E", "UC", "UN"]
+      "topdown": ["W", "O", "R", "K", "P", "I", "B", "D", "E", "A", "C", "UC", "UN"]
     },
     "EKCR": { "callsign": "Christianshede", "coord": [56.105, 9.392778] },
     "EKDB": { "callsign": "Dan B", "coord": [55.469039, 5.133064] },
@@ -4254,7 +4362,7 @@
     "EKEB": {
       "callsign": "Esbjerg",
       "coord": [55.525833, 8.551111],
-      "topdown": ["BA", "L", "V", "UV", "UN"]
+      "topdown": ["F", "BA", "L", "V", "UV", "UN"]
     },
     "EKEL": { "callsign": "Endelave", "coord": [55.756389, 10.248611] },
     "EKFR": { "callsign": "Freerslev", "coord": [55.898611, 12.245] },
@@ -4302,7 +4410,7 @@
     "EKOD": {
       "callsign": "Odense",
       "coord": [55.476664, 10.330933],
-      "topdown": ["D", "I", "E", "B", "UC", "UN"]
+      "topdown": ["F", "D", "I", "E", "B", "C", "A", "UC", "UN"]
     },
     "EKOH": { "callsign": "Odense Hems", "coord": [55.384508, 10.363936] },
     "EKPB": { "callsign": "Krusaa-Padborg", "coord": [54.870306, 9.279014] },
@@ -4315,7 +4423,7 @@
     "EKRK": {
       "callsign": "Roskilde",
       "coord": [55.585567, 12.131428],
-      "topdown": ["RD", "R", "K", "W", "O", "I", "B", "D", "E", "UC", "UN"]
+      "topdown": ["RA", "R", "K", "W", "O", "I", "B", "D", "E", "A", "C", "UC", "UN"]
     },
     "EKRN": {
       "callsign": "Roenne",
@@ -4329,7 +4437,7 @@
     "EKSB": {
       "callsign": "Soenderborg",
       "coord": [54.964367, 9.791731],
-      "topdown": ["SP", "N", "UV", "UN"]
+      "topdown": ["F", "SP", "N", "UV", "UN"]
     },
     "EKSC": { "callsign": "Skjold", "coord": [55.531594, 4.906689] },
     "EKSD": { "callsign": "Spjald", "coord": [56.102778, 8.514167] },
@@ -4357,13 +4465,13 @@
     "EKTW": { "callsign": "Tyra W", "coord": [55.716528, 4.750325] },
     "EKVA": { "callsign": "Vandel", "coord": [55.701111, 9.213611] },
     "EKVB": { "callsign": "Viborg", "coord": [56.40995, 9.409394] },
-    "EKVD": { "callsign": "Vamdrup", "coord": [55.436389, 9.330833] },
-    "EKVH": { "callsign": "Vesthimmerland", "coord": [56.847022, 9.458539] },
-    "EKVJ": {
-      "callsign": "Stauning",
-      "coord": [55.990278, 8.353611],
-      "topdown": ["BA", "L", "V", "UV", "UN"]
+    "EKVD": {
+     "callsign": "Vamdrup",
+     "coord": [55.436389, 9.330833],
+      "topdown": ["F", "SP", "N", "UV", "UN"]
     },
+    "EKVH": { "callsign": "Vesthimmerland", "coord": [56.847022, 9.458539] },
+    "EKVJ": { "callsign": "Stauning", "coord": [55.990278, 8.353611] },
     "EKVL": { "callsign": "Vaerloese", "coord": [55.769444, 12.323889] },
     "EKVO": { "callsign": "Vejroe", "coord": [55.025833, 11.348611] },
     "EKYT": {
